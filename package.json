@@ -1,0 +1,9 @@
+{
+  "name": "conference-tracker",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev -- --host 0.0.0.0"
+  }
+}
