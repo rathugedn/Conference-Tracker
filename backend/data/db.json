@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "usr_1784687907565",
+      "name": "alex",
+      "email": "alex@example.com",
+      "token": "mock_token_1784687907565"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "8beb46cf-eb66-4cb7-a6bd-1d4df749d6c2"
+    }
+  ],
+  "notifications": []
+}
